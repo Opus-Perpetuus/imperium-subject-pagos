@@ -1,0 +1,16 @@
+{
+  "health": {
+    "status": 200,
+    "ms": 0,
+    "body": {
+      "status": "ok",
+      "service": "subject-pagos",
+      "ready": true,
+      "time": "2026-12-07T00:41:44.875Z"
+    }
+  },
+  "manifest_technicalId": "subject-pagos",
+  "manifest_status": 200,
+  "root_ok": true,
+  "pasa": true
+}
